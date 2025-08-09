@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>KBeni Private Class</title>
+<link rel="manifest" href="manifest.json" />
+<style>
+  body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f0f0f0; }
+  header { background: #008C45; color: white; padding: 1rem; text-align: center; }
+  main { padding: 1rem; min-height: 80vh; }
+  footer { text-align: center; padding: 0.5rem; font-size: 0.8rem; color: #666; background: #eee; position: fixed; bottom: 0; width: 100%; }
+  #watermark { 
+    position: fixed; bottom: 2rem; left: 50%; transform: translateX(-50%);
+    font-size: 0.75rem; color: rgba(0,0,0,0.15); user-select: none;
+    pointer-events: none; z-index: 9999; font-weight: bold; letter-spacing: 1px;
+  }
+</style>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js').then(() => {
+      console.log('Service Worker registered');
+    });
+  }
+</script>
+</head>
+<body>
+<header><h1>KBeni Private Class - Olasz tanuló app</h1></header>
+<main>
+  <h2>Üdvözöllek az olasz tanuló appban!</h2>
+  <p>Itt különböző játékokkal, szókincs- és nyelvtan gyakorlással tanulhatsz olaszul.</p>
+  <p>Fejlesztés alatt... hamarosan játékok és feladatok!</p>
+</main>
+<footer>Karai Benjámin Árpád ötlete alapján</footer>
+<div id="watermark">Karai Benjámin Árpád ötlete alapján</div>
+</body>
+</html>
